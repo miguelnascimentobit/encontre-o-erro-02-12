@@ -1,0 +1,14 @@
+----HTML----
+Linha 7: O Script não está linkado com o index.html com "defer".
+Linha 7: Não tem o "type ="module".
+
+
+----Sript----
+Linha 1: Falta o "async" antes de function
+Linha 5 e 11: Falta "await" depois do sinal =
+Linha 5, 7 e 11: "resposta" está em português e não está em caixa alta.
+Linha 7: no if dentro dos parerenteses antes de "RESPONSE.ok" prescisa de uma exclamação "!", para significar diferente.
+Linha 1 e 2: "id"(1)  "ID"(2)  estão escritos de maneiras diferentes.
+Linha 16: Ausência do "(error)" após o "Catch" 
+Linha 17: Palavra escrita de maneira errada "erro.message"
+Linha 13: "titulo" prescisa ser igual esta escrito no json que esta em ingles "title".
